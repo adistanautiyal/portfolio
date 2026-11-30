@@ -4,7 +4,7 @@ export const contact = {
   linkedin: 'https://www.linkedin.com/in/adista-nautiyal-3011a7294',
   github: 'https://github.com/adistanautiyal',
   phone: '9289030897',            // optional
-  resume: '/assets/Adista%20(5).pdf'
+  resume: '/assets/Adista-resume.pdf'
 }
 export const projects = [
   { name: 'Product Management Case Study', image: '/assets/notion.png', link: '', linkLabel: 'View on GitHub ↗',
